@@ -30,6 +30,24 @@
 
         <!-- Step 1: Generation -->
         <section id="step-1" class="step active">
+            <div class="book" id="book" hidden aria-labelledby="bookTitle">
+                <div class="book-head">
+                    <h2 id="bookTitle">ញាតិរបស់ខ្ញុំ</h2>
+                    <span class="book-count" id="bookCount"></span>
+                </div>
+                <div class="book-search-wrap">
+                    <label class="visually-hidden" for="bookSearch">ស្វែងរកឈ្មោះ</label>
+                    <input id="bookSearch" class="book-search" type="search" placeholder="ស្វែងរកឈ្មោះ" autocomplete="off" hidden>
+                </div>
+                <ul class="book-list" id="bookList"></ul>
+                <p class="book-empty" id="bookEmpty" hidden></p>
+            </div>
+
+            <div class="undo" id="undo" role="status" aria-live="polite" hidden>
+                <span>បានលុប <strong id="undoName"></strong></span>
+                <button type="button" id="undoBtn" onclick="undoDelete()">ធ្វើវិញ</button>
+            </div>
+
             <p class="hint">ឆ្លើយ 2 ឬ 3 សំណួរ</p>
             <p class="question">តើបុគ្គលនោះនៅជំនាន់ណា?</p>
             <div class="button-options">
@@ -136,6 +154,14 @@
                 <p class="result-missing-title">មិនទាន់មានពាក្យហៅក្នុងតារាងទេ</p>
                 <p class="result-missing-note" id="resultMissingNote"></p>
             </div>
+            <form class="save-form" id="saveForm" hidden>
+                <label class="save-label" for="relativeName">ឈ្មោះគាត់</label>
+                <div class="save-row">
+                    <input class="save-input" id="relativeName" name="name" type="text" maxlength="60" autocomplete="off" placeholder="ឧ. សុខា">
+                    <button type="submit" class="btn-save">រក្សាទុក</button>
+                </div>
+                <p class="save-status" id="saveStatus" role="status" aria-live="polite"></p>
+            </form>
             <button type="button" class="btn-primary" onclick="restart()">ចាប់ផ្តើមឡើងវិញ</button>
         </section>
 

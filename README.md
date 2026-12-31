@@ -1,6 +1,6 @@
 # HavFam - a Family Relationship Title Identifier
 
-A web-based tool to determine the **culturally correct title for your relatives**, designed for Cambodian-Chinese kinship rules. Titles depend on **generation, gender, age, and parent-side relationships**.
+A web-based tool to determine the **culturally correct title for your relatives**, designed for Cambodian-Chinese kinship rules. Titles depend on **generation, gender, age, and parent-side relationships**. You can also save relatives by name; saved names and titles stay in your browser on that device and are never sent anywhere.
 
 Try it at [https://kimhorp.github.io/havfam/](https://kimhorp.github.io/havfam/).
 
