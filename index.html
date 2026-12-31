@@ -13,6 +13,15 @@
 <body>
     <main class="sheet">
         <header class="masthead">
+            <svg class="masthead-art" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+                <circle cx="36" cy="26" r="12"/>
+                <circle cx="84" cy="26" r="12"/>
+                <path d="M42 37c4 12 12 18 18 22M78 37c-4 12-12 18-18 22"/>
+                <circle cx="60" cy="68" r="10"/>
+                <path d="M60 78v10M60 88c-6 0-12 4-14 10M60 88c6 0 12 4 14 10"/>
+                <circle cx="44" cy="104" r="7"/>
+                <circle cx="76" cy="104" r="7"/>
+            </svg>
             <p class="brand">HavFam</p>
             <h1>កម្មវិធីរករបៀបហៅបងប្អូន</h1>
         </header>
@@ -21,10 +30,17 @@
 
         <!-- Step 1: Generation -->
         <section id="step-1" class="step active">
+            <p class="hint">ឆ្លើយ 2 ឬ 3 សំណួរ</p>
             <p class="question">តើបុគ្គលនោះនៅជំនាន់ណា?</p>
             <div class="button-options">
-                <button type="button" class="option-btn" onclick="selectGeneration('self')">ជំនាន់របស់អ្នក</button>
-                <button type="button" class="option-btn" onclick="selectGeneration('parent')">ជំនាន់ឪពុកម្តាយ</button>
+                <button type="button" class="option-btn" onclick="selectGeneration('self')">
+                    <svg class="opt-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/></svg>
+                    <span>ជំនាន់របស់អ្នក</span>
+                </button>
+                <button type="button" class="option-btn" onclick="selectGeneration('parent')">
+                    <svg class="opt-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2.5 20c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5M10.5 20c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5"/></svg>
+                    <span>ជំនាន់ឪពុកម្តាយ</span>
+                </button>
             </div>
         </section>
 
@@ -32,8 +48,14 @@
         <section id="step-2a" class="step">
             <p class="question">តើបុគ្គលនោះមានអាយុច្រើនជាង ឬតិចជាងអ្នក?</p>
             <div class="button-options">
-                <button type="button" class="option-btn" onclick="selectAge('older')">ច្រើនជាង</button>
-                <button type="button" class="option-btn" onclick="selectAge('younger')">តិចជាង</button>
+                <button type="button" class="option-btn" onclick="selectAge('older')">
+                    <svg class="opt-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+                    <span>ច្រើនជាង</span>
+                </button>
+                <button type="button" class="option-btn" onclick="selectAge('younger')">
+                    <svg class="opt-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+                    <span>តិចជាង</span>
+                </button>
             </div>
         </section>
 
@@ -41,8 +63,14 @@
         <section id="step-2b" class="step">
             <p class="question">តើគាត់មកពីខាងម្តាយ ឬខាងឪពុក?</p>
             <div class="button-options">
-                <button type="button" class="option-btn" onclick="selectSide('mom')">ខាងម្តាយ</button>
-                <button type="button" class="option-btn" onclick="selectSide('dad')">ខាងឪពុក</button>
+                <button type="button" class="option-btn" onclick="selectSide('mom')">
+                    <svg class="opt-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/><path d="M8 4.5C8.8 2.8 10.3 2 12 2s3.2.8 4 2.5"/></svg>
+                    <span>ខាងម្តាយ</span>
+                </button>
+                <button type="button" class="option-btn" onclick="selectSide('dad')">
+                    <svg class="opt-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/></svg>
+                    <span>ខាងឪពុក</span>
+                </button>
             </div>
         </section>
 
@@ -50,8 +78,14 @@
         <section id="step-3a" class="step">
             <p class="question">តើគាត់ជាបុរស ឬស្ត្រី?</p>
             <div class="button-options">
-                <button type="button" class="option-btn" onclick="selectGender('male')">បុរស</button>
-                <button type="button" class="option-btn" onclick="selectGender('female')">ស្ត្រី</button>
+                <button type="button" class="option-btn" onclick="selectGender('male')">
+                    <svg class="opt-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="14" r="6"/><path d="M14.5 9.5L20 4M15 4h5v5"/></svg>
+                    <span>បុរស</span>
+                </button>
+                <button type="button" class="option-btn" onclick="selectGender('female')">
+                    <svg class="opt-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="6"/><path d="M12 15v6M9 18h6"/></svg>
+                    <span>ស្ត្រី</span>
+                </button>
             </div>
         </section>
 
@@ -59,8 +93,14 @@
         <section id="step-3b" class="step">
             <p class="question">តើគាត់ជាបងប្អូនប្រុស ឬបងប្អូនស្រីរបស់ឪពុកម្តាយអ្នក?</p>
             <div class="button-options">
-                <button type="button" class="option-btn" onclick="selectSiblingGender('brother')">បងប្អូនប្រុស</button>
-                <button type="button" class="option-btn" onclick="selectSiblingGender('sister')">បងប្អូនស្រី</button>
+                <button type="button" class="option-btn" onclick="selectSiblingGender('brother')">
+                    <svg class="opt-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="14" r="6"/><path d="M14.5 9.5L20 4M15 4h5v5"/></svg>
+                    <span>បងប្អូនប្រុស</span>
+                </button>
+                <button type="button" class="option-btn" onclick="selectSiblingGender('sister')">
+                    <svg class="opt-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="6"/><path d="M12 15v6M9 18h6"/></svg>
+                    <span>បងប្អូនស្រី</span>
+                </button>
             </div>
         </section>
 
@@ -68,8 +108,14 @@
         <section id="step-4b" class="step">
             <p class="question">តើគាត់ច្រើនជាង ឬតិចជាងឪពុកអ្នក?</p>
             <div class="button-options">
-                <button type="button" class="option-btn" onclick="selectSiblingAge('older')">ច្រើនជាង</button>
-                <button type="button" class="option-btn" onclick="selectSiblingAge('younger')">តិចជាង</button>
+                <button type="button" class="option-btn" onclick="selectSiblingAge('older')">
+                    <svg class="opt-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+                    <span>ច្រើនជាង</span>
+                </button>
+                <button type="button" class="option-btn" onclick="selectSiblingAge('younger')">
+                    <svg class="opt-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+                    <span>តិចជាង</span>
+                </button>
             </div>
         </section>
 
@@ -77,11 +123,11 @@
         <section id="result" class="result" aria-live="polite" hidden>
             <p class="result-path" id="resultPath"></p>
             <div class="result-pair" id="resultPair">
-                <div class="result-person">
+                <div class="result-person result-primary">
                     <p class="result-label">ហៅថា</p>
                     <p class="result-title" id="resultTitle"></p>
                 </div>
-                <div class="result-person" id="resultSpouseWrap">
+                <div class="result-person result-spouse" id="resultSpouseWrap">
                     <p class="result-label">ដៃគូរបស់គាត់</p>
                     <p class="result-title" id="resultSpouse"></p>
                 </div>
